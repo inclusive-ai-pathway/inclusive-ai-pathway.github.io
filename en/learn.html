@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Learn — Inclusive AI Pathway</title>
+<meta name="description" content="Free starter resources for Python, maths for AI, machine learning and assistive technology, with notes on accessibility.">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#2a1650">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&display=swap">
+<link rel="stylesheet" href="../assets/css/style.css?v=2">
+<script src="../assets/js/a11y.js?v=2" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<!-- HEADER (shared) -->
+<header class="site-header">
+  <div class="container header-row">
+    <a class="site-name" href="index.html">
+      <svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect width="40" height="40" rx="12" fill="#2a1650"/><path d="M9 29 C15 29 15 20 20 20 S25 11 31 11" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="1 4.5"/><circle cx="9" cy="29" r="4" fill="#8ee3c8"/><circle cx="20" cy="20" r="4" fill="#ffd166"/><circle cx="31" cy="11" r="4" fill="#ff7452"/></svg>
+      <span>Inclusive AI Pathway</span>
+    </a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="pathway.html">Pathway</a></li>
+        <li><a href="learn.html" aria-current="page">Learn</a></li>
+        <li><a href="join.html">Join</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="accessibility.html">Accessibility</a></li>
+        <li><a href="../learn.html" lang="vi" hreflang="vi">Tiếng Việt</a></li>
+      </ul>
+    </nav>
+    <div class="display-settings" hidden>
+      <button type="button" class="display-toggle" aria-expanded="false" aria-controls="display-panel">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg>
+        Display
+      </button>
+      <div class="display-panel" id="display-panel" hidden>
+        <p id="display-label">Display settings</p>
+        <div class="a11y-tools" role="group" aria-labelledby="display-label" hidden>
+          <button type="button" data-action="smaller" aria-label="Decrease text size">A−</button>
+          <button type="button" data-action="reset" aria-label="Reset display settings">Reset</button>
+          <button type="button" data-action="larger" aria-label="Increase text size">A+</button>
+          <button type="button" class="wide" data-action="contrast" aria-pressed="false">High contrast</button>
+          <button type="button" class="wide" data-action="dyslexia" aria-pressed="false">Dyslexia-friendly spacing</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+<!-- /HEADER -->
+
+<main id="main" tabindex="-1">
+  <section class="page-hero"><div class="container">
+    <p class="eyebrow">Free resources</p>
+    <h1>Starter resources</h1>
+    <p class="lead">These resources are well known, free, and useful for beginners. You do not need to finish any of them before you join. Each entry includes a general note about accessibility. Sites change over time, so check each site's own accessibility pages for the latest information.</p>
+  </div></section>
+  <div class="container prose">
+      <h2>Start here</h2>
+      <p><a href="lesson-0.html">Lesson 0: What is a machine learning model?</a> is a short, accessible text lesson. It needs no prior knowledge.</p>
+
+      <h2>Python</h2>
+      <ul class="resource-list">
+        <li>
+          <a href="https://docs.python.org/3/tutorial/">The Python official tutorial</a>. The official guide to the language, from first steps to functions and modules.
+          <span class="access-note">Accessibility: plain text that works well with screen readers and magnification.</span>
+        </li>
+        <li>
+          <a href="https://www.kaggle.com/learn/python">Kaggle Learn: Python</a>. Short lessons with practice exercises that run in your web browser.
+          <span class="access-note">Accessibility: mostly written lessons. Check the captions on any video you watch.</span>
+        </li>
+        <li>
+          <a href="https://colab.research.google.com/">Google Colab</a>. A free notebook environment in your web browser, so there is nothing to install. It is where we will run most of our code.
+          <span class="access-note">Accessibility: code is text-based, which suits screen readers. Colab has keyboard shortcuts for notebook actions.</span>
+        </li>
+      </ul>
+
+      <h2>Maths for AI</h2>
+      <ul class="resource-list">
+        <li>
+          <a href="https://www.khanacademy.org/math/linear-algebra">Khan Academy: Linear algebra</a>. Lessons on vectors and matrices, with practice questions.
+          <span class="access-note">Accessibility: videos have captions, and many lessons also have written text.</span>
+        </li>
+        <li>
+          <a href="https://www.khanacademy.org/math/statistics-probability">Khan Academy: Statistics and probability</a>. Lessons on averages, probability and how to read data.
+          <span class="access-note">Accessibility: videos have captions, and many lessons also have written text.</span>
+        </li>
+        <li>
+          <a href="https://mml-book.github.io/">Mathematics for Machine Learning</a>. A free textbook that covers the maths behind machine learning. It is available as a PDF.
+          <span class="access-note">Accessibility: the PDF may not be fully tagged for screen readers. Ask your mentor for a text version if you need one.</span>
+        </li>
+      </ul>
+
+      <h2>Machine learning</h2>
+      <ul class="resource-list">
+        <li>
+          <a href="https://developers.google.com/machine-learning/crash-course">Google Machine Learning Crash Course</a>. A course that introduces machine learning ideas with short lessons and exercises.
+          <span class="access-note">Accessibility: a mix of text, short videos and interactive exercises. Check the captions on each video.</span>
+        </li>
+        <li>
+          <a href="https://www.kaggle.com/learn/intro-to-machine-learning">Kaggle Learn: Intro to Machine Learning</a>. A short course that teaches you to build and check a simple model in Python.
+          <span class="access-note">Accessibility: written lessons with code exercises that run in the browser.</span>
+        </li>
+      </ul>
+
+      <h2>Assistive technology</h2>
+      <ul class="resource-list">
+        <li>
+          <a href="https://www.nvaccess.org/">NVDA</a>. A free, open-source screen reader for Windows.
+          <span class="access-note">Accessibility: this is itself an assistive technology. It is free to download and use.</span>
+        </li>
+        <li>
+          <a href="https://code.visualstudio.com/docs/editor/accessibility">Visual Studio Code: Accessibility</a>. Guidance on using the VS Code code editor with a screen reader, magnifier or keyboard.
+          <span class="access-note">Accessibility: the guide itself is written text.</span>
+        </li>
+        <li>
+          <a href="https://www.w3.org/WAI/fundamentals/accessibility-intro/">W3C Web Accessibility Initiative: Introduction to accessibility</a>. A plain introduction to why accessibility matters and the common barriers people face online.
+          <span class="access-note">Accessibility: written in plain language, with links to further guidance.</span>
+        </li>
+      </ul>
+  </div>
+</main>
+
+<!-- FOOTER (shared) -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="site-name" href="index.html">
+          <svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect width="40" height="40" rx="12" fill="#3d2275"/><path d="M9 29 C15 29 15 20 20 20 S25 11 31 11" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="1 4.5"/><circle cx="9" cy="29" r="4" fill="#8ee3c8"/><circle cx="20" cy="20" r="4" fill="#ffd166"/><circle cx="31" cy="11" r="4" fill="#ff7452"/></svg>
+          <span>Inclusive AI Pathway</span>
+        </a>
+        <p>A free pathway into AI for women with disabilities in Vietnam. Supported by the Elsevier Mathematical Sciences Sponsorship Fund.</p>
+      </div>
+      <div>
+        <h2>Explore</h2>
+        <ul>
+          <li><a href="pathway.html">The pathway</a></li>
+          <li><a href="learn.html">Learning resources</a></li>
+          <li><a href="join.html">Join or mentor</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Contact</h2>
+        <ul>
+          <li><a href="mailto:vinh.dq4@buv.edu.vn">vinh.dq4@buv.edu.vn</a></li>
+          <li><a href="accessibility.html">Accessibility statement</a></li>
+          <li><a href="../learn.html" lang="vi" hreflang="vi">Tiếng Việt</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Inclusive AI Pathway. Content licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
+    </div>
+  </div>
+</footer>
+<!-- /FOOTER -->
+</body>
+</html>

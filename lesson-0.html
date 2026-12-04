@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="en">
+<html lang="vi">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Lesson 0: What is a machine learning model? — Inclusive AI Pathway</title>
-<meta name="description" content="A short, accessible first lesson: what a machine learning model is, with one simple equation, a worked example and a small Python program.">
+<title>Bài 0: Mô hình học máy là gì? — Inclusive AI Pathway</title>
+<meta name="description" content="Bài học đầu tiên ngắn và dễ tiếp cận: mô hình học máy là gì, với một phương trình đơn giản, một ví dụ minh họa và một chương trình Python nhỏ.">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <meta name="theme-color" content="#2a1650">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -31,7 +31,7 @@
 <script src="assets/js/a11y.js?v=2" defer></script>
 </head>
 <body>
-<a class="skip-link" href="#main">Skip to main content</a>
+<a class="skip-link" href="#main">Bỏ qua, đến nội dung chính</a>
 <!-- HEADER (shared) -->
 <header class="site-header">
   <div class="container header-row">
@@ -39,30 +39,30 @@
       <svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect width="40" height="40" rx="12" fill="#2a1650"/><path d="M9 29 C15 29 15 20 20 20 S25 11 31 11" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="1 4.5"/><circle cx="9" cy="29" r="4" fill="#8ee3c8"/><circle cx="20" cy="20" r="4" fill="#ffd166"/><circle cx="31" cy="11" r="4" fill="#ff7452"/></svg>
       <span>Inclusive AI Pathway</span>
     </a>
-    <nav aria-label="Main">
+    <nav aria-label="Menu chính">
       <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="pathway.html">Pathway</a></li>
-        <li><a href="learn.html">Learn</a></li>
-        <li><a href="join.html">Join</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="accessibility.html">Accessibility</a></li>
-        <li><a href="vi/index.html" lang="vi" hreflang="vi">Tiếng Việt</a></li>
+        <li><a href="index.html">Trang chủ</a></li>
+        <li><a href="pathway.html">Lộ trình</a></li>
+        <li><a href="learn.html">Học</a></li>
+        <li><a href="join.html">Tham gia</a></li>
+        <li><a href="about.html">Giới thiệu</a></li>
+        <li><a href="accessibility.html">Khả năng tiếp cận</a></li>
+        <li><a href="en/lesson-0.html" lang="en" hreflang="en">English</a></li>
       </ul>
     </nav>
     <div class="display-settings" hidden>
       <button type="button" class="display-toggle" aria-expanded="false" aria-controls="display-panel">
         <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg>
-        Display
+        Hiển thị
       </button>
       <div class="display-panel" id="display-panel" hidden>
-        <p id="display-label">Display settings</p>
+        <p id="display-label">Cài đặt hiển thị</p>
         <div class="a11y-tools" role="group" aria-labelledby="display-label" hidden>
-          <button type="button" data-action="smaller" aria-label="Decrease text size">A−</button>
-          <button type="button" data-action="reset" aria-label="Reset display settings">Reset</button>
-          <button type="button" data-action="larger" aria-label="Increase text size">A+</button>
-          <button type="button" class="wide" data-action="contrast" aria-pressed="false">High contrast</button>
-          <button type="button" class="wide" data-action="dyslexia" aria-pressed="false">Dyslexia-friendly spacing</button>
+          <button type="button" data-action="smaller" aria-label="Giảm cỡ chữ">A−</button>
+          <button type="button" data-action="reset" aria-label="Đặt lại cài đặt hiển thị">Đặt lại</button>
+          <button type="button" data-action="larger" aria-label="Tăng cỡ chữ">A+</button>
+          <button type="button" class="wide" data-action="contrast" aria-pressed="false">Tương phản cao</button>
+          <button type="button" class="wide" data-action="dyslexia" aria-pressed="false">Giãn chữ dễ đọc</button>
         </div>
       </div>
     </div>
@@ -72,35 +72,35 @@
 
 <main id="main" tabindex="-1">
   <section class="page-hero"><div class="container">
-    <p class="eyebrow">Lesson 0 · Start here</p>
-    <h1>Lesson 0: What is a machine learning model?</h1>
-    <p class="lead">You do not need any experience. Every equation is followed by a sentence in plain language, so you can follow along even if you use a screen reader or do not read maths.</p>
+    <p class="eyebrow">Bài 0 · Bắt đầu tại đây</p>
+    <h1>Bài 0: Mô hình học máy là gì?</h1>
+    <p class="lead">Bạn không cần có kinh nghiệm gì. Mỗi phương trình đều đi kèm một câu giải thích bằng ngôn ngữ đời thường, để bạn có thể theo dõi ngay cả khi bạn dùng trình đọc màn hình hoặc không quen đọc công thức toán.</p>
   </div></section>
   <div class="container prose">
-      <h2>The big idea</h2>
-      <p>A machine learning model learns a rule from examples. Instead of writing the rule yourself, you show the computer many examples of inputs and the answers that go with them. The computer then finds a rule that fits those examples well enough to make a prediction for a new input.</p>
+      <h2>Ý tưởng lớn</h2>
+      <p>Một mô hình học máy học một quy tắc từ các ví dụ. Thay vì tự viết quy tắc, bạn cho máy tính xem nhiều ví dụ về đầu vào và đáp án đi kèm. Sau đó, máy tính tìm ra một quy tắc đủ khớp với các ví dụ ấy để dự đoán cho một đầu vào mới.</p>
 
-      <h2>A simple model: a straight line</h2>
-      <p>The simplest model is a straight line. We write it like this:</p>
+      <h2>Một mô hình đơn giản: đường thẳng</h2>
+      <p>Mô hình đơn giản nhất là một đường thẳng. Chúng ta viết nó như sau:</p>
       <p class="mjx-display">\[ y = w\,x + b \]</p>
-      <p>In plain words: the answer <em>y</em> is found by multiplying the input <em>x</em> by a number <em>w</em>, and then adding a number <em>b</em>.</p>
+      <p>Nói đơn giản: đáp án <em>y</em> được tìm bằng cách nhân đầu vào <em>x</em> với một số <em>w</em>, rồi cộng thêm một số <em>b</em>.</p>
       <ul>
-        <li><strong>x</strong> is the input, for example the number of hours a student studies.</li>
-        <li><strong>y</strong> is the output, the prediction, for example the score the model expects.</li>
-        <li><strong>w</strong> is the weight. It sets how steep the line is: how much the output changes for each extra hour.</li>
-        <li><strong>b</strong> is the bias. It moves the line up or down: the output before any studying is counted.</li>
+        <li><strong>x</strong> là đầu vào, ví dụ số giờ một học sinh học.</li>
+        <li><strong>y</strong> là đầu ra, tức là dự đoán, ví dụ điểm số mà mô hình kỳ vọng.</li>
+        <li><strong>w</strong> là trọng số. Nó quyết định đường thẳng dốc đến đâu: đầu ra thay đổi bao nhiêu khi có thêm mỗi giờ học.</li>
+        <li><strong>b</strong> là độ lệch (bias). Nó nâng hoặc hạ đường thẳng: đó là đầu ra khi chưa tính giờ học nào.</li>
       </ul>
-      <p>Learning means finding good values for <em>w</em> and <em>b</em>, so that the line's predictions match the examples as closely as possible.</p>
+      <p>Học nghĩa là tìm những giá trị tốt cho <em>w</em> và <em>b</em>, để dự đoán của đường thẳng khớp với các ví dụ càng sát càng tốt.</p>
 
-      <h2>A worked example</h2>
-      <p>Here is an imaginary example, with made-up numbers for teaching only. Suppose the model has weight <em>w</em> = 5 and bias <em>b</em> = 40. The rule is then <span>score = 5 × hours + 40</span>. In plain words: each hour of study adds 5 points to a starting score of 40.</p>
-      <div class="table-wrap" tabindex="0" role="region" aria-label="Predicted score table">
+      <h2>Một ví dụ minh họa</h2>
+      <p>Đây là một ví dụ giả định, các con số được đặt ra chỉ để minh họa cho bài học. Giả sử mô hình có trọng số <em>w</em> = 5 và độ lệch <em>b</em> = 40. Khi đó quy tắc là <span>điểm = 5 × giờ + 40</span>. Nói đơn giản: mỗi giờ học cộng thêm 5 điểm vào số điểm xuất phát là 40.</p>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Bảng điểm dự đoán">
         <table>
-          <caption>Predicted score for different hours of study (imaginary numbers)</caption>
+          <caption>Điểm dự đoán theo số giờ học (số tưởng tượng)</caption>
           <thead>
             <tr>
-              <th scope="col">Hours studied (x)</th>
-              <th scope="col">Predicted score (y)</th>
+              <th scope="col">Số giờ học (x)</th>
+              <th scope="col">Điểm dự đoán (y)</th>
             </tr>
           </thead>
           <tbody>
@@ -123,48 +123,48 @@
           </tbody>
         </table>
       </div>
-      <p>For example, with 4 hours of study, the model predicts 5 × 4 + 40 = 60. In plain words: four hours of study gives a predicted score of 60.</p>
+      <p>Ví dụ, với 4 giờ học, mô hình dự đoán 5 × 4 + 40 = 60. Nói đơn giản: bốn giờ học cho điểm dự đoán là 60.</p>
 
-      <h2>Try it in Python</h2>
-      <p>This short program makes the same prediction. It uses only plain Python, so it needs no extra libraries.</p>
-      <pre tabindex="0" aria-label="Python code example"><code>w = 5                      # weight: points added per hour
-b = 40                     # bias: the starting score
-hours = 4                  # input x: hours studied
+      <h2>Thử với Python</h2>
+      <p>Chương trình ngắn này đưa ra cùng một dự đoán. Chương trình chỉ dùng Python thuần, nên bạn không cần cài thêm thư viện nào.</p>
+      <pre tabindex="0" aria-label="Ví dụ mã Python"><code>w = 5                      # trọng số: số điểm cộng thêm mỗi giờ
+b = 40                     # độ lệch (bias): điểm xuất phát
+hours = 4                  # đầu vào x: số giờ học
 prediction = w * hours + b # y = w x + b
 print("Predicted score:", prediction)
 # Output: Predicted score: 60</code></pre>
       <div class="note">
-        <h2>Try it</h2>
-        <p>Open <a href="https://colab.research.google.com/">Google Colab</a> in your web browser and create a new notebook. Paste the code into a code cell. Run the cell with the Run button, or with Shift and Enter. Then change <code>hours = 4</code> to <code>hours = 6</code> and run it again. You should see a predicted score of 70. In plain words: six hours of study gives a predicted score of 70.</p>
+        <h2>Thử ngay</h2>
+        <p>Mở <a href="https://colab.research.google.com/">Google Colab</a> trong trình duyệt web và tạo một sổ tay mới. Dán mã vào một ô mã. Chạy ô bằng nút Run, hoặc bằng Shift và Enter. Sau đó đổi <code>hours = 4</code> thành <code>hours = 6</code> và chạy lại. Bạn sẽ thấy điểm dự đoán là 70. Nói đơn giản: sáu giờ học cho điểm dự đoán là 70.</p>
       </div>
 
-      <h2>Check your understanding</h2>
+      <h2>Kiểm tra mức độ hiểu bài của bạn</h2>
       <ol>
         <li>
-          <p>In the equation y = w x + b, what does x stand for?</p>
+          <p>Trong phương trình y = w x + b, x đại diện cho gì?</p>
           <details>
-            <summary>Show the answer</summary>
-            <p>x is the input: the information we give the model. In our example, x is the number of hours studied.</p>
+            <summary>Xem đáp án</summary>
+            <p>x là đầu vào: thông tin chúng ta đưa cho mô hình. Trong ví dụ của chúng ta, x là số giờ học.</p>
           </details>
         </li>
         <li>
-          <p>If w gets bigger, and x and b stay the same, what happens to the prediction?</p>
+          <p>Nếu w lớn hơn, còn x và b giữ nguyên, thì dự đoán thay đổi thế nào?</p>
           <details>
-            <summary>Show the answer</summary>
-            <p>The prediction gets bigger, when x is a positive number. For example, with w = 6 and 4 hours of study, the prediction is 6 × 4 + 40 = 64, instead of 60. The line becomes steeper.</p>
+            <summary>Xem đáp án</summary>
+            <p>Dự đoán sẽ lớn hơn, khi x là một số dương. Ví dụ, với w = 6 và 4 giờ học, dự đoán là 6 × 4 + 40 = 64, thay vì 60. Đường thẳng trở nên dốc hơn.</p>
           </details>
         </li>
         <li>
-          <p>What does "learning" mean for this model?</p>
+          <p>"Học" nghĩa là gì đối với mô hình này?</p>
           <details>
-            <summary>Show the answer</summary>
-            <p>Learning means finding good values for w and b, so that the predictions match the examples well.</p>
+            <summary>Xem đáp án</summary>
+            <p>Học nghĩa là tìm những giá trị tốt cho w và b, để các dự đoán khớp với các ví dụ.</p>
           </details>
         </li>
       </ol>
 
-      <h2>Where next?</h2>
-      <p>Explore the <a href="learn.html">starter resources</a> to continue, or <a href="join.html">register your interest</a> in the pathway.</p>
+      <h2>Tiếp theo là gì?</h2>
+      <p>Khám phá <a href="learn.html">tài nguyên khởi đầu</a> để tiếp tục, hoặc <a href="join.html">đăng ký quan tâm</a> đến lộ trình.</p>
   </div>
 </main>
 
@@ -177,28 +177,28 @@ print("Predicted score:", prediction)
           <svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect width="40" height="40" rx="12" fill="#3d2275"/><path d="M9 29 C15 29 15 20 20 20 S25 11 31 11" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="1 4.5"/><circle cx="9" cy="29" r="4" fill="#8ee3c8"/><circle cx="20" cy="20" r="4" fill="#ffd166"/><circle cx="31" cy="11" r="4" fill="#ff7452"/></svg>
           <span>Inclusive AI Pathway</span>
         </a>
-        <p>A free pathway into AI for women with disabilities in Vietnam. Supported by the Elsevier Mathematical Sciences Sponsorship Fund.</p>
+        <p>Lộ trình AI miễn phí dành cho phụ nữ khuyết tật tại Việt Nam. Được hỗ trợ bởi Quỹ Tài trợ Khoa học Toán học của Elsevier (Elsevier Mathematical Sciences Sponsorship Fund).</p>
       </div>
       <div>
-        <h2>Explore</h2>
+        <h2>Khám phá</h2>
         <ul>
-          <li><a href="pathway.html">The pathway</a></li>
-          <li><a href="learn.html">Learning resources</a></li>
-          <li><a href="join.html">Join or mentor</a></li>
-          <li><a href="about.html">About</a></li>
+          <li><a href="pathway.html">Lộ trình</a></li>
+          <li><a href="learn.html">Tài nguyên học tập</a></li>
+          <li><a href="join.html">Tham gia hoặc làm người hướng dẫn</a></li>
+          <li><a href="about.html">Giới thiệu</a></li>
         </ul>
       </div>
       <div>
-        <h2>Contact</h2>
+        <h2>Liên hệ</h2>
         <ul>
           <li><a href="mailto:vinh.dq4@buv.edu.vn">vinh.dq4@buv.edu.vn</a></li>
-          <li><a href="accessibility.html">Accessibility statement</a></li>
-          <li><a href="vi/index.html" lang="vi" hreflang="vi">Tiếng Việt</a></li>
+          <li><a href="accessibility.html">Khả năng tiếp cận</a></li>
+          <li><a href="en/lesson-0.html" lang="en" hreflang="en">English</a></li>
         </ul>
       </div>
     </div>
     <div class="footer-bottom">
-      <p>© 2026 Inclusive AI Pathway. Content licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
+      <p>© 2026 Inclusive AI Pathway. Nội dung được cấp phép theo <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
     </div>
   </div>
 </footer>

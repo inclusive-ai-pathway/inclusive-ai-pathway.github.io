@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pathway — Inclusive AI Pathway</title>
+<meta name="description" content="The three stages of the Inclusive AI Pathway: learn, build and compete, with judging criteria and answers to common questions.">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#2a1650">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&display=swap">
+<link rel="stylesheet" href="../assets/css/style.css?v=2">
+<script src="../assets/js/a11y.js?v=2" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+<!-- HEADER (shared) -->
+<header class="site-header">
+  <div class="container header-row">
+    <a class="site-name" href="index.html">
+      <svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect width="40" height="40" rx="12" fill="#2a1650"/><path d="M9 29 C15 29 15 20 20 20 S25 11 31 11" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="1 4.5"/><circle cx="9" cy="29" r="4" fill="#8ee3c8"/><circle cx="20" cy="20" r="4" fill="#ffd166"/><circle cx="31" cy="11" r="4" fill="#ff7452"/></svg>
+      <span>Inclusive AI Pathway</span>
+    </a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="pathway.html" aria-current="page">Pathway</a></li>
+        <li><a href="learn.html">Learn</a></li>
+        <li><a href="join.html">Join</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="accessibility.html">Accessibility</a></li>
+        <li><a href="../pathway.html" lang="vi" hreflang="vi">Tiếng Việt</a></li>
+      </ul>
+    </nav>
+    <div class="display-settings" hidden>
+      <button type="button" class="display-toggle" aria-expanded="false" aria-controls="display-panel">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg>
+        Display
+      </button>
+      <div class="display-panel" id="display-panel" hidden>
+        <p id="display-label">Display settings</p>
+        <div class="a11y-tools" role="group" aria-labelledby="display-label" hidden>
+          <button type="button" data-action="smaller" aria-label="Decrease text size">A−</button>
+          <button type="button" data-action="reset" aria-label="Reset display settings">Reset</button>
+          <button type="button" data-action="larger" aria-label="Increase text size">A+</button>
+          <button type="button" class="wide" data-action="contrast" aria-pressed="false">High contrast</button>
+          <button type="button" class="wide" data-action="dyslexia" aria-pressed="false">Dyslexia-friendly spacing</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+<!-- /HEADER -->
+
+<main id="main" tabindex="-1">
+  <section class="page-hero"><div class="container">
+    <p class="eyebrow">The pathway</p>
+    <h1>The pathway, step by step</h1>
+    <p class="lead">The pathway takes about 3 to 4 months in total. It has three stages. You can join the first stage without any experience, and each stage builds on the one before.</p>
+  </div></section>
+  <div class="container prose">
+      <h2>The timeline</h2>
+      <ol class="timeline">
+        <li>
+          <h3>Stage 1: Learn (about 4 to 6 weeks)</h3>
+          <p>An accessible bootcamp that teaches you the foundations, with one-to-one or small-group mentoring so you are never left to work things out alone.</p>
+          <p><strong>What you learn:</strong></p>
+          <ul>
+            <li><strong>Python:</strong> writing simple programs, working with data, and using functions.</li>
+            <li><strong>Maths for AI:</strong> linear algebra (vectors and matrices), probability, and the basics of optimisation (how a computer improves a guess step by step).</li>
+            <li><strong>Machine learning:</strong> learning from examples, training a model, and checking how well it works on new data.</li>
+          </ul>
+        </li>
+        <li>
+          <h3>Stage 2: Build (about 2 to 3 weeks)</h3>
+          <p>Small teams take part in a mini-hackathon. Each team chooses a real, socially meaningful problem and builds a working solution. Possible topics include Vietnamese language tools, accessible route planning, and education or health data.</p>
+        </li>
+        <li>
+          <h3>Stage 3: Compete (after the hackathon)</h3>
+          <p>We support the top teams to enter national and regional AI competitions and hackathons. There will be a showcase of teams' work and certificates. The final event is mainly online, with an option to attend in person.</p>
+        </li>
+      </ol>
+
+      <h2>How teams are judged</h2>
+      <p>In the Build stage, each team is judged on three things.</p>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Judging criteria table">
+        <table>
+          <caption>Judging criteria for the Build stage</caption>
+          <thead>
+            <tr>
+              <th scope="col">Criterion</th>
+              <th scope="col">What we look for</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Mathematical reasoning</th>
+              <td>A clear explanation of the method, why it was chosen, and what the numbers show.</td>
+            </tr>
+            <tr>
+              <th scope="row">Working solution</th>
+              <td>A solution that runs and does what the team says it does.</td>
+            </tr>
+            <tr>
+              <th scope="row">Real-world value</th>
+              <td>A clear benefit to real people, especially people with disabilities.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>What we provide</h2>
+      <p>Support is available across the whole pathway. It includes participation stipends or completion grants, internet and assistive technology support, sign-language interpretation and captioning on request, cloud compute such as Google Colab, travel support for the in-person final event, and prizes. Details are to be announced.</p>
+
+      <h2>Frequently asked questions</h2>
+      <details>
+        <summary>Do I need to know how to code?</summary>
+        <p>No. The bootcamp starts from the very beginning. You will learn Python step by step.</p>
+      </details>
+      <details>
+        <summary>Does it cost anything?</summary>
+        <p>No. The pathway is free to take part in. Some participants may receive stipends or completion grants. Details are to be announced.</p>
+      </details>
+      <details>
+        <summary>Where does it take place?</summary>
+        <p>Mainly online. The final event is hybrid, so you can take part online or in person.</p>
+      </details>
+      <details>
+        <summary>How many people can join?</summary>
+        <p>The first cohort is a small pilot group of about 15 to 25 participants.</p>
+      </details>
+      <details>
+        <summary>Can I use a screen reader or other assistive technology?</summary>
+        <p>Yes. Tell us which tools you use when you register interest, so we can plan for them. Our materials are written in plain text where possible.</p>
+      </details>
+      <details>
+        <summary>What support can I ask for?</summary>
+        <p>You can ask for sign-language interpretation, captions, internet or equipment support, and any other help that lets you take part. Tell us what you need, and we will talk with you about what is possible.</p>
+      </details>
+      <details>
+        <summary>When does it start, and how do I apply?</summary>
+        <p>Application dates are to be announced. The application form is not open yet. In the meantime, you can <a href="join.html">register your interest</a> by email.</p>
+      </details>
+  </div>
+</main>
+
+<!-- FOOTER (shared) -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="site-name" href="index.html">
+          <svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect width="40" height="40" rx="12" fill="#3d2275"/><path d="M9 29 C15 29 15 20 20 20 S25 11 31 11" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="1 4.5"/><circle cx="9" cy="29" r="4" fill="#8ee3c8"/><circle cx="20" cy="20" r="4" fill="#ffd166"/><circle cx="31" cy="11" r="4" fill="#ff7452"/></svg>
+          <span>Inclusive AI Pathway</span>
+        </a>
+        <p>A free pathway into AI for women with disabilities in Vietnam. Supported by the Elsevier Mathematical Sciences Sponsorship Fund.</p>
+      </div>
+      <div>
+        <h2>Explore</h2>
+        <ul>
+          <li><a href="pathway.html">The pathway</a></li>
+          <li><a href="learn.html">Learning resources</a></li>
+          <li><a href="join.html">Join or mentor</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Contact</h2>
+        <ul>
+          <li><a href="mailto:vinh.dq4@buv.edu.vn">vinh.dq4@buv.edu.vn</a></li>
+          <li><a href="accessibility.html">Accessibility statement</a></li>
+          <li><a href="../pathway.html" lang="vi" hreflang="vi">Tiếng Việt</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Inclusive AI Pathway. Content licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
+    </div>
+  </div>
+</footer>
+<!-- /FOOTER -->
+</body>
+</html>
