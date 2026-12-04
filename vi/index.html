@@ -6,123 +6,176 @@
 <title>Lộ trình AI hòa nhập — Inclusive AI Pathway</title>
 <meta name="description" content="Lộ trình AI miễn phí, chủ yếu trực tuyến, dành cho phụ nữ khuyết tật tại Việt Nam: giới thiệu, lộ trình, cách đăng ký quan tâm và khả năng tiếp cận.">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#2a1650">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&display=swap">
 <link rel="stylesheet" href="../assets/css/style.css">
 <script src="../assets/js/a11y.js" defer></script>
 </head>
 <body>
-<a class="skip-link" href="#main">Chuyển đến nội dung chính</a>
+<a class="skip-link" href="#main">Bỏ qua, đến nội dung chính</a>
+
+<!-- HEADER (shared) -->
 <header class="site-header">
-  <div class="inner">
-    <a class="site-name" href="#trang-chu">Lộ trình AI hòa nhập</a>
+  <div class="container header-row">
+    <a class="site-name" href="index.html">
+      <svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect width="40" height="40" rx="12" fill="#2a1650"/><path d="M9 29 C15 29 15 20 20 20 S25 11 31 11" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="1 4.5"/><circle cx="9" cy="29" r="4" fill="#8ee3c8"/><circle cx="20" cy="20" r="4" fill="#ffd166"/><circle cx="31" cy="11" r="4" fill="#ff7452"/></svg>
+      <span>Lộ trình AI hòa nhập</span>
+    </a>
     <nav aria-label="Menu chính">
       <ul>
-        <li><a href="#trang-chu">Trang chủ</a></li>
+        <li><a href="index.html" aria-current="page">Trang chủ</a></li>
+        <li><a href="#danh-cho-ai">Dành cho ai</a></li>
         <li><a href="#lo-trinh">Lộ trình</a></li>
         <li><a href="#tham-gia">Tham gia</a></li>
-        <li><a href="#tiep-can">Khả năng tiếp cận</a></li>
-        <li><a href="../learn.html" lang="en" hreflang="en">Tài nguyên học tập (tiếng Anh)</a></li>
+        <li><a href="#tiep-can">Tiếp cận</a></li>
+        <li><a href="../learn.html" hreflang="en">Tài liệu <span class="visually-hidden">(tiếng Anh)</span></a></li>
         <li><a href="../index.html" lang="en" hreflang="en">English</a></li>
       </ul>
     </nav>
-    <div class="a11y-tools" role="group" aria-label="Cài đặt hiển thị" hidden>
-      <button type="button" data-action="smaller" aria-label="Giảm cỡ chữ">A−</button>
-      <button type="button" data-action="larger" aria-label="Tăng cỡ chữ">A+</button>
-      <button type="button" data-action="reset">Đặt lại</button>
-      <button type="button" data-action="contrast" aria-pressed="false">Tương phản cao</button>
-      <button type="button" data-action="dyslexia" aria-pressed="false">Khoảng cách chữ dễ đọc</button>
+    <div class="display-settings" hidden>
+      <button type="button" class="display-toggle" aria-expanded="false" aria-controls="display-panel">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg>
+        Hiển thị
+      </button>
+      <div class="display-panel" id="display-panel" hidden>
+        <p id="display-label">Cài đặt hiển thị</p>
+        <div class="a11y-tools" role="group" aria-labelledby="display-label" hidden>
+          <button type="button" data-action="smaller" aria-label="Giảm cỡ chữ">A−</button>
+          <button type="button" data-action="reset" aria-label="Đặt lại cài đặt hiển thị">Đặt lại</button>
+          <button type="button" data-action="larger" aria-label="Tăng cỡ chữ">A+</button>
+          <button type="button" class="wide" data-action="contrast" aria-pressed="false">Tương phản cao</button>
+          <button type="button" class="wide" data-action="dyslexia" aria-pressed="false">Giãn chữ dễ đọc</button>
+        </div>
+      </div>
     </div>
   </div>
 </header>
+<!-- /HEADER -->
 
 <main id="main" tabindex="-1">
-  <section class="hero" id="trang-chu">
+
+  <section class="page-hero" id="trang-chu"><div class="container">
+    <p class="eyebrow">Miễn phí · Phụ nữ khuyết tật · Việt Nam</p>
     <h1>Lộ trình AI hòa nhập cho phụ nữ khuyết tật</h1>
     <p class="lead">Một lộ trình miễn phí, chủ yếu trực tuyến, giúp bạn đi từ những bước đầu tiên với AI đến một dự án có ý nghĩa thực tế và các cuộc thi. Bạn không cần biết lập trình trước.</p>
+  </div></section>
+
+  <div class="container prose">
     <p class="meta">Tên tiếng Anh: An Inclusive AI Competition Pathway for Women with Disabilities.</p>
     <div class="button-row">
       <a class="button primary" href="#tham-gia">Đăng ký quan tâm</a>
       <a class="button secondary" href="#lo-trinh">Xem lộ trình</a>
     </div>
-  </section>
 
-  <h2 id="danh-cho-ai">Lộ trình này dành cho ai?</h2>
-  <p>Lộ trình dành cho phụ nữ khuyết tật tại Việt Nam, những người quan tâm đến AI và đang bắt đầu từ đầu. Chúng tôi chào đón phụ nữ có khiếm thị, khiếm thính, khuyết tật vận động, khuyết tật nhận thức hoặc khó khăn trong học tập, khó khăn về tâm lý xã hội, và những người có bệnh mạn tính.</p>
-  <p>Bạn không cần có kinh nghiệm lập trình. Chúng tôi dạy từ những điều cơ bản nhất, và sẽ điều chỉnh cách dạy để phù hợp với bạn.</p>
+    <h2 id="danh-cho-ai">Lộ trình này dành cho ai?</h2>
+    <p>Lộ trình dành cho phụ nữ khuyết tật tại Việt Nam, những người quan tâm đến AI và đang bắt đầu từ đầu. Chúng tôi chào đón phụ nữ có khiếm thị, khiếm thính, khuyết tật vận động, khuyết tật nhận thức hoặc khó khăn trong học tập, khó khăn về tâm lý xã hội, và những người có bệnh mạn tính.</p>
+    <p>Bạn không cần có kinh nghiệm lập trình. Chúng tôi dạy từ những điều cơ bản nhất, và sẽ điều chỉnh cách dạy để phù hợp với bạn.</p>
 
-  <h2 id="lo-trinh">Ba giai đoạn</h2>
-  <ul class="cards">
-    <li class="card">
-      <h3>Học</h3>
-      <span class="stage-label">Giai đoạn 1 · Khoảng 4 đến 6 tuần</span>
-      <p>Khóa học nhập môn dễ tiếp cận về Python, toán cho AI (đại số tuyến tính, xác suất và những kiến thức tối ưu cơ bản) và học máy. Có người hướng dẫn kèm riêng hoặc theo nhóm nhỏ.</p>
-    </li>
-    <li class="card">
-      <h3>Xây dựng</h3>
-      <span class="stage-label">Giai đoạn 2 · Khoảng 2 đến 3 tuần</span>
-      <p>Một cuộc thi hackathon mini theo nhóm, giải quyết một vấn đề thực tế có ý nghĩa với cộng đồng, chẳng hạn công cụ xử lý tiếng Việt, lập kế hoạch lộ trình đi lại dễ tiếp cận, hoặc dữ liệu về giáo dục và y tế. Bài làm được chấm theo lập luận toán học, giải pháp hoạt động được và giá trị thực tế.</p>
-    </li>
-    <li class="card">
-      <h3>Thi đấu</h3>
-      <span class="stage-label">Giai đoạn 3 · Sau hackathon</span>
-      <p>Hỗ trợ các nhóm xuất sắc tham gia các cuộc thi và hackathon AI quốc gia hoặc khu vực, cùng buổi giới thiệu kết quả và giấy chứng nhận.</p>
-    </li>
-  </ul>
+    <h2 id="lo-trinh">Ba giai đoạn</h2>
+    <ul class="cards">
+      <li class="card">
+        <h3>Học</h3>
+        <span class="stage-label">Giai đoạn 1 · Khoảng 4 đến 6 tuần</span>
+        <p>Khóa học nhập môn dễ tiếp cận về Python, toán cho AI (đại số tuyến tính, xác suất và những kiến thức tối ưu cơ bản) và học máy. Có người hướng dẫn kèm riêng hoặc theo nhóm nhỏ.</p>
+      </li>
+      <li class="card">
+        <h3>Xây dựng</h3>
+        <span class="stage-label">Giai đoạn 2 · Khoảng 2 đến 3 tuần</span>
+        <p>Một cuộc thi hackathon mini theo nhóm, giải quyết một vấn đề thực tế có ý nghĩa với cộng đồng, chẳng hạn công cụ xử lý tiếng Việt, lập kế hoạch lộ trình đi lại dễ tiếp cận, hoặc dữ liệu về giáo dục và y tế. Bài làm được chấm theo lập luận toán học, giải pháp hoạt động được và giá trị thực tế.</p>
+      </li>
+      <li class="card">
+        <h3>Thi đấu</h3>
+        <span class="stage-label">Giai đoạn 3 · Sau hackathon</span>
+        <p>Hỗ trợ các nhóm xuất sắc tham gia các cuộc thi và hackathon AI quốc gia hoặc khu vực, cùng buổi giới thiệu kết quả và giấy chứng nhận.</p>
+      </li>
+    </ul>
 
-  <h2>Chúng tôi hỗ trợ những gì?</h2>
-  <ul>
-    <li>Trợ cấp tham gia, hoặc hỗ trợ khi hoàn thành khóa học</li>
-    <li>Hỗ trợ internet và thiết bị trợ giúp</li>
-    <li>Phiên dịch ngôn ngữ ký hiệu và phụ đề theo yêu cầu</li>
-    <li>Tài nguyên tính toán trên đám mây, ví dụ Google Colab</li>
-    <li>Hỗ trợ đi lại cho sự kiện cuối khóa được tổ chức trực tiếp</li>
-    <li>Giải thưởng cho các nhóm</li>
-  </ul>
-  <p>Chi tiết, bao gồm mức hỗ trợ và cách nhận, sẽ được thông báo sau.</p>
+    <h2>Chúng tôi hỗ trợ những gì?</h2>
+    <ul>
+      <li>Trợ cấp tham gia, hoặc hỗ trợ khi hoàn thành khóa học</li>
+      <li>Hỗ trợ internet và thiết bị trợ giúp</li>
+      <li>Phiên dịch ngôn ngữ ký hiệu và phụ đề theo yêu cầu</li>
+      <li>Tài nguyên tính toán trên đám mây, ví dụ Google Colab</li>
+      <li>Hỗ trợ đi lại cho sự kiện cuối khóa được tổ chức trực tiếp</li>
+      <li>Giải thưởng cho các nhóm</li>
+    </ul>
+    <p>Chi tiết, bao gồm mức hỗ trợ và cách nhận, sẽ được thông báo sau.</p>
 
-  <h2 id="tham-gia">Cách tham gia</h2>
-  <h3>Ai có thể tham gia?</h3>
-  <p>Phụ nữ khuyết tật đang sống tại Việt Nam và đang bắt đầu học về AI. Tiêu chí tham gia chi tiết và quy trình lựa chọn sẽ được thông báo sau.</p>
-  <h3>Chi phí</h3>
-  <p>Lộ trình miễn phí. Một số người tham gia có thể nhận trợ cấp hoặc hỗ trợ hoàn thành khóa học. Chi tiết sẽ được thông báo sau.</p>
-  <h3>Đăng ký quan tâm</h3>
-  <p>Biểu mẫu đăng ký chính thức chưa mở. Bạn có thể đăng ký quan tâm bằng cách gửi email đến địa chỉ dưới đây.</p>
-  <p class="button-row">
-    <a class="button primary" href="mailto:vinh.dq4@buv.edu.vn?subject=Inclusive%20AI%20Pathway%20-%20Register%20interest">Đăng ký quan tâm qua email</a>
-  </p>
-  <p>Địa chỉ email: <a href="mailto:vinh.dq4@buv.edu.vn">vinh.dq4@buv.edu.vn</a></p>
-  <p>Trong email, bạn có thể ghi:</p>
-  <ul>
-    <li>họ và tên</li>
-    <li>nơi bạn đang sống</li>
-    <li>khuyết tật và nhu cầu hỗ trợ của bạn (không bắt buộc)</li>
-    <li>điều bạn mong muốn học được</li>
-    <li>cách liên lạc bạn thích</li>
-  </ul>
-  <p>Bạn có thể trả lời bằng tiếng Việt hoặc tiếng Anh. Bạn cũng có thể yêu cầu cách liên lạc khác, ví dụ qua điện thoại, Zalo, văn bản, hoặc một cuộc gọi có người phiên dịch ngôn ngữ ký hiệu.</p>
-  <h3>Mentor và đối tác</h3>
-  <p>Chúng tôi mời các tình nguyện viên và tổ chức tham gia với vai trò mentor hoặc đối tác. Hãy gửi email đến địa chỉ trên và cho chúng tôi biết bạn muốn đóng góp như thế nào.</p>
+    <h2 id="tham-gia">Cách tham gia</h2>
+    <h3>Ai có thể tham gia?</h3>
+    <p>Phụ nữ khuyết tật đang sống tại Việt Nam và đang bắt đầu học về AI. Tiêu chí tham gia chi tiết và quy trình lựa chọn sẽ được thông báo sau.</p>
+    <h3>Chi phí</h3>
+    <p>Lộ trình miễn phí. Một số người tham gia có thể nhận trợ cấp hoặc hỗ trợ hoàn thành khóa học. Chi tiết sẽ được thông báo sau.</p>
+    <h3>Đăng ký quan tâm</h3>
+    <p>Biểu mẫu đăng ký chính thức chưa mở. Bạn có thể đăng ký quan tâm bằng cách gửi email đến địa chỉ dưới đây.</p>
+    <p class="button-row">
+      <a class="button primary" href="mailto:vinh.dq4@buv.edu.vn?subject=Inclusive%20AI%20Pathway%20-%20Register%20interest">Đăng ký quan tâm qua email</a>
+    </p>
+    <p>Địa chỉ email: <a href="mailto:vinh.dq4@buv.edu.vn">vinh.dq4@buv.edu.vn</a></p>
+    <p>Trong email, bạn có thể ghi:</p>
+    <ul>
+      <li>họ và tên</li>
+      <li>nơi bạn đang sống</li>
+      <li>khuyết tật và nhu cầu hỗ trợ của bạn (không bắt buộc)</li>
+      <li>điều bạn mong muốn học được</li>
+      <li>cách liên lạc bạn thích</li>
+    </ul>
+    <p>Bạn có thể trả lời bằng tiếng Việt hoặc tiếng Anh. Bạn cũng có thể yêu cầu cách liên lạc khác, ví dụ qua điện thoại, Zalo, văn bản, hoặc một cuộc gọi có người phiên dịch ngôn ngữ ký hiệu.</p>
+    <h3>Mentor và đối tác</h3>
+    <p>Chúng tôi mời các tình nguyện viên và tổ chức tham gia với vai trò mentor hoặc đối tác. Hãy gửi email đến địa chỉ trên và cho chúng tôi biết bạn muốn đóng góp như thế nào.</p>
 
-  <h2 id="tiep-can">Khả năng tiếp cận</h2>
-  <p>Chúng tôi đặt mục tiêu đáp ứng tiêu chuẩn WCAG 2.2, mức AA. Trang web có:</p>
-  <ul>
-    <li>liên kết "Chuyển đến nội dung chính" ở đầu mỗi trang</li>
-    <li>điều hướng hoàn toàn bằng bàn phím, với viền nổi bật khi bạn đang chọn một mục</li>
-    <li>cài đặt cỡ chữ, tương phản cao và khoảng cách chữ dễ đọc, được lưu trong trình duyệt của bạn</li>
-    <li>công thức toán được hiển thị rõ ràng, kèm câu giải thích bằng ngôn ngữ đời thường</li>
-    <li>nội dung vẫn đọc được khi không bật JavaScript</li>
-  </ul>
-  <p>Video do chúng tôi làm sẽ có phụ đề và bản văn bản. Chúng tôi dẫn liên kết đến một số trang web bên ngoài mà chúng tôi không kiểm soát được, nên những trang đó có thể chưa dễ tiếp cận. Một số tệp PDF có thể chưa được gắn thẻ đầy đủ cho trình đọc màn hình.</p>
-  <p>Nếu bạn gặp rào cản khi sử dụng trang web, hãy gửi email cho chúng tôi. Chúng tôi sẽ trả lời sớm nhất có thể và cho bạn biết chúng tôi sẽ làm gì.</p>
-  <p>Xem <a href="../accessibility.html" lang="en" hreflang="en">bản tuyên bố khả năng tiếp cận đầy đủ (tiếng Anh)</a>. Cập nhật lần cuối: tháng 12 năm 2026.</p>
-  <p>Tài liệu học tập và liên kết tham khảo có tại <a href="../learn.html" lang="en" hreflang="en">trang Tài nguyên học tập (tiếng Anh)</a>.</p>
+    <h2 id="tiep-can">Khả năng tiếp cận</h2>
+    <p>Chúng tôi đặt mục tiêu đáp ứng tiêu chuẩn WCAG 2.2, mức AA. Trang web có:</p>
+    <ul>
+      <li>liên kết "Chuyển đến nội dung chính" ở đầu mỗi trang</li>
+      <li>điều hướng hoàn toàn bằng bàn phím, với viền nổi bật khi bạn đang chọn một mục</li>
+      <li>cài đặt cỡ chữ, tương phản cao và khoảng cách chữ dễ đọc, được lưu trong trình duyệt của bạn</li>
+      <li>công thức toán được hiển thị rõ ràng, kèm câu giải thích bằng ngôn ngữ đời thường</li>
+      <li>nội dung vẫn đọc được khi không bật JavaScript</li>
+    </ul>
+    <p>Video do chúng tôi làm sẽ có phụ đề và bản văn bản. Chúng tôi dẫn liên kết đến một số trang web bên ngoài mà chúng tôi không kiểm soát được, nên những trang đó có thể chưa dễ tiếp cận. Một số tệp PDF có thể chưa được gắn thẻ đầy đủ cho trình đọc màn hình.</p>
+    <p>Nếu bạn gặp rào cản khi sử dụng trang web, hãy gửi email cho chúng tôi. Chúng tôi sẽ trả lời sớm nhất có thể và cho bạn biết chúng tôi sẽ làm gì.</p>
+    <p>Xem <a href="../accessibility.html" hreflang="en">bản tuyên bố khả năng tiếp cận đầy đủ (tiếng Anh)</a>. Cập nhật lần cuối: tháng 12 năm 2026.</p>
+    <p>Tài liệu học tập và liên kết tham khảo có tại <a href="../learn.html" hreflang="en">trang Tài nguyên học tập (tiếng Anh)</a>.</p>
+  </div>
 </main>
 
+<!-- FOOTER (shared) -->
 <footer class="site-footer">
-  <div class="inner">
-    <p>Dự án này được hỗ trợ bởi Quỹ Tài trợ Khoa học Toán học Elsevier (Elsevier Mathematical Sciences Sponsorship Fund).</p>
-    <p>Liên hệ: <a href="mailto:vinh.dq4@buv.edu.vn">vinh.dq4@buv.edu.vn</a> · <a href="../accessibility.html" lang="en" hreflang="en">Accessibility statement (English)</a></p>
-    <p>© 2026 Lộ trình AI hòa nhập. Nội dung được cấp phép theo <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="site-name" href="index.html">
+          <svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect width="40" height="40" rx="12" fill="#3d2275"/><path d="M9 29 C15 29 15 20 20 20 S25 11 31 11" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="1 4.5"/><circle cx="9" cy="29" r="4" fill="#8ee3c8"/><circle cx="20" cy="20" r="4" fill="#ffd166"/><circle cx="31" cy="11" r="4" fill="#ff7452"/></svg>
+          <span>Lộ trình AI hòa nhập</span>
+        </a>
+        <p>Lộ trình AI miễn phí dành cho phụ nữ khuyết tật tại Việt Nam. Được hỗ trợ bởi Quỹ Tài trợ Khoa học Toán học Elsevier (Elsevier Mathematical Sciences Sponsorship Fund).</p>
+      </div>
+      <div>
+        <h2>Khám phá</h2>
+        <ul>
+          <li><a href="../pathway.html">Lộ trình</a></li>
+          <li><a href="../learn.html">Tài nguyên học tập</a></li>
+          <li><a href="../join.html">Tham gia hoặc làm mentor</a></li>
+          <li><a href="../about.html">Giới thiệu</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Liên hệ</h2>
+        <ul>
+          <li><a href="mailto:vinh.dq4@buv.edu.vn">vinh.dq4@buv.edu.vn</a></li>
+          <li><a href="../accessibility.html">Tiếp cận</a></li>
+          <li><a href="../index.html" lang="en" hreflang="en">English</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Lộ trình AI hòa nhập. Nội dung được cấp phép theo <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
+    </div>
   </div>
 </footer>
+<!-- /FOOTER -->
 </body>
 </html>

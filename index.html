@@ -3,17 +3,28 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Home — Inclusive AI Pathway</title>
+<title>Inclusive AI Pathway — Start your journey in AI</title>
 <meta name="description" content="A free, mainly online pathway from first steps in AI to a real project and competition, for women with disabilities in Vietnam.">
+<meta name="theme-color" content="#2a1650">
+<meta property="og:title" content="Inclusive AI Pathway">
+<meta property="og:description" content="A free pathway into AI for women with disabilities in Vietnam: learn, build, compete.">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&display=swap">
 <link rel="stylesheet" href="assets/css/style.css">
 <script src="assets/js/a11y.js" defer></script>
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
+
+<!-- HEADER (shared) -->
 <header class="site-header">
-  <div class="inner">
-    <a class="site-name" href="index.html">Inclusive AI Pathway</a>
+  <div class="container header-row">
+    <a class="site-name" href="index.html">
+      <svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect width="40" height="40" rx="12" fill="#2a1650"/><path d="M9 29 C15 29 15 20 20 20 S25 11 31 11" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="1 4.5"/><circle cx="9" cy="29" r="4" fill="#8ee3c8"/><circle cx="20" cy="20" r="4" fill="#ffd166"/><circle cx="31" cy="11" r="4" fill="#ff7452"/></svg>
+      <span>Inclusive AI Pathway</span>
+    </a>
     <nav aria-label="Main">
       <ul>
         <li><a href="index.html" aria-current="page">Home</a></li>
@@ -25,72 +36,239 @@
         <li><a href="vi/index.html" lang="vi" hreflang="vi">Tiếng Việt</a></li>
       </ul>
     </nav>
-    <div class="a11y-tools" role="group" aria-label="Display settings" hidden>
-      <button type="button" data-action="smaller" aria-label="Decrease text size">A−</button>
-      <button type="button" data-action="larger" aria-label="Increase text size">A+</button>
-      <button type="button" data-action="reset">Reset</button>
-      <button type="button" data-action="contrast" aria-pressed="false">High contrast</button>
-      <button type="button" data-action="dyslexia" aria-pressed="false">Dyslexia-friendly spacing</button>
+    <div class="display-settings" hidden>
+      <button type="button" class="display-toggle" aria-expanded="false" aria-controls="display-panel">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg>
+        Display
+      </button>
+      <div class="display-panel" id="display-panel" hidden>
+        <p id="display-label">Display settings</p>
+        <div class="a11y-tools" role="group" aria-labelledby="display-label" hidden>
+          <button type="button" data-action="smaller" aria-label="Decrease text size">A−</button>
+          <button type="button" data-action="reset" aria-label="Reset display settings">Reset</button>
+          <button type="button" data-action="larger" aria-label="Increase text size">A+</button>
+          <button type="button" class="wide" data-action="contrast" aria-pressed="false">High contrast</button>
+          <button type="button" class="wide" data-action="dyslexia" aria-pressed="false">Dyslexia-friendly spacing</button>
+        </div>
+      </div>
     </div>
   </div>
 </header>
+<!-- /HEADER -->
 
 <main id="main" tabindex="-1">
+
   <section class="hero">
-    <h1>An Inclusive AI Competition Pathway for Women with Disabilities</h1>
-    <p class="lead">Learn the basics of AI at your own pace, build a project that matters to you, and take it to a competition. The pathway is free.</p>
-    <div class="button-row">
-      <a class="button primary" href="join.html">Register interest</a>
-      <a class="button secondary" href="pathway.html">See the pathway</a>
+    <div class="container hero-grid">
+      <div>
+        <p class="eyebrow">Free pathway · Women with disabilities · Vietnam</p>
+        <h1>Your path into <span class="hl">AI</span> starts here.</h1>
+        <p class="lead">Learn the basics of AI at your own pace, build a project that matters to you, and take it to a real competition. No coding experience needed.</p>
+        <div class="button-row">
+          <a class="button primary" href="join.html">Register interest <span class="arrow" aria-hidden="true">→</span></a>
+          <a class="button ghost" href="pathway.html">See the pathway</a>
+        </div>
+        <ul class="chips" aria-label="Key facts">
+          <li class="chip">Free to join</li>
+          <li class="chip">Online first</li>
+          <li class="chip">Mentors for every learner</li>
+          <li class="chip"><span lang="vi">Có tiếng Việt</span> — <a href="vi/index.html" lang="vi" hreflang="vi">Đọc bằng tiếng Việt</a></li>
+        </ul>
+      </div>
+      <svg class="hero-art" viewBox="0 0 400 400" aria-hidden="true" focusable="false">
+        <defs>
+          <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#8ee3c8" stop-opacity=".35"/><stop offset="1" stop-color="#8ee3c8" stop-opacity="0"/></radialGradient>
+        </defs>
+        <circle cx="200" cy="200" r="190" fill="url(#glow)"/>
+        <g stroke="#ffffff" stroke-opacity=".18" stroke-width="1.5">
+          <line x1="70" y1="120" x2="150" y2="80"/><line x1="150" y1="80" x2="250" y2="110"/><line x1="250" y1="110" x2="330" y2="70"/>
+          <line x1="70" y1="120" x2="110" y2="200"/><line x1="250" y1="110" x2="300" y2="190"/><line x1="110" y1="200" x2="190" y2="170"/>
+          <line x1="190" y1="170" x2="300" y2="190"/><line x1="300" y1="190" x2="340" y2="270"/><line x1="110" y1="200" x2="60" y2="290"/>
+        </g>
+        <g fill="#ffffff" fill-opacity=".55">
+          <circle cx="70" cy="120" r="4"/><circle cx="150" cy="80" r="5"/><circle cx="250" cy="110" r="4"/><circle cx="330" cy="70" r="5"/>
+          <circle cx="110" cy="200" r="4"/><circle cx="190" cy="170" r="3"/><circle cx="300" cy="190" r="4"/><circle cx="340" cy="270" r="3"/><circle cx="60" cy="290" r="4"/>
+        </g>
+        <path d="M70 340 C150 340 140 250 205 250 S270 150 335 150" fill="none" stroke="#ffffff" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 14"/>
+        <g>
+          <circle cx="70" cy="340" r="30" fill="#8ee3c8"/>
+          <path d="M59 333h22v15H59z M70 333v15" fill="none" stroke="#1f1535" stroke-width="3.5" stroke-linejoin="round"/>
+        </g>
+        <g>
+          <circle cx="205" cy="250" r="30" fill="#ffd166"/>
+          <path d="M196 241l-9 9 9 9M214 241l9 9-9 9" fill="none" stroke="#1f1535" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+        <g>
+          <circle cx="335" cy="150" r="36" fill="#ff7452"/>
+          <path d="M322 134h26v8a13 13 0 0 1-26 0z M335 155v8 M326 166h18 M322 138h-6a6 6 0 0 0 6 8 M348 138h6a6 6 0 0 1-6 8" fill="none" stroke="#1f1535" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </g>
+      </svg>
     </div>
-    <p class="meta">Inclusive AI Pathway is the short name for this project. Read this page in <a href="vi/index.html" lang="vi" hreflang="vi">Tiếng Việt</a>.</p>
   </section>
 
-  <h2>Who is this for?</h2>
-  <p>This pathway is for women with disabilities in Vietnam who are curious about AI and are just starting out. We welcome women with visual, hearing, physical or mobility, cognitive or learning, psychosocial, or chronic health conditions, and anyone who needs a different way of learning or taking part.</p>
-  <p>You do not need any coding experience. We teach from the beginning, and we will adjust how we teach to suit you.</p>
+  <section class="section">
+    <div class="container">
+      <div class="section-head">
+        <h2>Three stages, one pathway</h2>
+        <p>About three to four months from your first line of code to a real AI competition. Each stage builds on the one before.</p>
+      </div>
+      <ol class="steps">
+        <li class="step">
+          <span class="step-num" aria-hidden="true">01</span>
+          <h3>Learn</h3>
+          <span class="stage-label">About 4 to 6 weeks</span>
+          <p>An accessible bootcamp in Python, maths for AI and machine learning, with one-to-one or small-group mentoring.</p>
+        </li>
+        <li class="step">
+          <span class="step-num" aria-hidden="true">02</span>
+          <h3>Build</h3>
+          <span class="stage-label">About 2 to 3 weeks</span>
+          <p>A team mini-hackathon on a real problem, such as Vietnamese language tools, accessible route planning, or education and health data.</p>
+        </li>
+        <li class="step">
+          <span class="step-num" aria-hidden="true">03</span>
+          <h3>Compete</h3>
+          <span class="stage-label">After the hackathon</span>
+          <p>Support for the top teams to enter national and regional AI competitions, with a showcase of everyone's work.</p>
+        </li>
+      </ol>
+      <p class="button-row"><a class="button secondary" href="pathway.html">Read the full pathway <span class="arrow" aria-hidden="true">→</span></a></p>
+    </div>
+  </section>
 
-  <h2>Three stages</h2>
-  <ul class="cards">
-    <li class="card">
-      <h3>Learn</h3>
-      <span class="stage-label">Stage 1 · About 4 to 6 weeks</span>
-      <p>An accessible bootcamp in Python, maths for AI (linear algebra, probability and optimisation basics) and machine learning, with one-to-one or small-group mentoring.</p>
-    </li>
-    <li class="card">
-      <h3>Build</h3>
-      <span class="stage-label">Stage 2 · About 2 to 3 weeks</span>
-      <p>A team mini-hackathon on a real problem that matters to people, such as Vietnamese language tools, accessible route planning, or education or health data. Teams are judged on mathematical reasoning, a working solution and real-world value.</p>
-    </li>
-    <li class="card">
-      <h3>Compete</h3>
-      <span class="stage-label">Stage 3 · After the hackathon</span>
-      <p>Support for the top teams to enter national and regional AI competitions and hackathons, with a showcase and certificates.</p>
-    </li>
-  </ul>
-  <p class="button-row"><a class="button secondary" href="pathway.html">Read the full pathway</a></p>
+  <section class="section alt">
+    <div class="container">
+      <div class="section-head">
+        <h2>Designed for access from day one</h2>
+        <p>Many AI courses lose people at the first scanned PDF or uncaptioned video. We start from access.</p>
+      </div>
+      <ul class="features">
+        <li class="feature">
+          <span class="icon-badge mint"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 5h11a3 3 0 0 1 3 3v11H7a3 3 0 0 1-3-3z"/><path d="M8 9h6M8 13h6"/></svg></span>
+          <h3>Screen-reader friendly</h3>
+          <p>Lessons in structured web pages, with maths your screen reader can read aloud.</p>
+        </li>
+        <li class="feature">
+          <span class="icon-badge sun"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 13h3M13 13h4M7 16h6"/></svg></span>
+          <h3>Captions and sign language</h3>
+          <p>Captioned videos, and sign-language interpretation when you ask for it.</p>
+        </li>
+        <li class="feature">
+          <span class="icon-badge coral"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+          <h3>Your pace, your way</h3>
+          <p>Mostly online, flexible deadlines, and support for internet and assistive technology.</p>
+        </li>
+        <li class="feature">
+          <span class="icon-badge sky"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="10" r="2.5"/><path d="M3 19a6 6 0 0 1 12 0M14 19a4 4 0 0 1 7-2.6"/></svg></span>
+          <h3>A mentor beside you</h3>
+          <p>One-to-one or small-group mentoring, so you never have to work things out alone.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
 
-  <h2>What we provide</h2>
-  <ul>
-    <li>Participation stipends or completion grants</li>
-    <li>Internet and assistive technology support</li>
-    <li>Sign-language interpretation and captioning on request</li>
-    <li>Cloud computing, for example Google Colab</li>
-    <li>Travel support for the in-person final event</li>
-    <li>Prizes for teams</li>
-  </ul>
-  <p>Details, including amounts and how support is paid, are to be announced.</p>
+  <section class="section">
+    <div class="container split">
+      <div>
+        <h2>Who is this for?</h2>
+        <p class="big-quote">Women with disabilities in Vietnam who are <span class="hl">curious about AI</span> and just starting out.</p>
+        <p>You do not need any coding experience. We teach from the beginning and adjust how we teach to suit you.</p>
+      </div>
+      <div>
+        <h3>Everyone is welcome, including women with</h3>
+        <ul class="tag-list">
+          <li>Visual disabilities</li>
+          <li>Hearing disabilities</li>
+          <li>Physical or mobility disabilities</li>
+          <li>Cognitive or learning disabilities</li>
+          <li>Psychosocial disabilities</li>
+          <li>Chronic health conditions</li>
+        </ul>
+        <p class="meta" style="margin-top:1rem">And anyone who needs a different way of learning or taking part.</p>
+      </div>
+    </div>
+  </section>
 
-  <h2>Funding</h2>
-  <p>This project is supported by the Elsevier Mathematical Sciences Sponsorship Fund.</p>
+  <section class="section alt">
+    <div class="container">
+      <div class="section-head">
+        <h2>What we provide</h2>
+        <p>The pathway is free. We also help remove the practical barriers to taking part.</p>
+      </div>
+      <ul class="checklist">
+        <li>Participation stipends or completion grants</li>
+        <li>Internet and assistive technology support</li>
+        <li>Sign-language interpretation and captioning on request</li>
+        <li>Cloud computing, for example Google Colab</li>
+        <li>Travel support for the in-person final event</li>
+        <li>Prizes for teams</li>
+      </ul>
+      <p class="meta" style="margin-top:1.5rem">Details, including amounts and how support is paid, are to be announced.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="funder">
+        <div>
+          <p class="label">Supported by</p>
+          <p class="name">Elsevier Mathematical Sciences Sponsorship Fund</p>
+        </div>
+        <p style="margin-left:auto"><a href="about.html">About the project <span aria-hidden="true">→</span></a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="padding-top:0">
+    <div class="container">
+      <div class="cta-band">
+        <span class="blob" aria-hidden="true"></span>
+        <h2>Ready to take your first step?</h2>
+        <p>Applications are not open yet. Register your interest and we will contact you when the first cohort opens.</p>
+        <div class="button-row">
+          <a class="button primary" href="join.html">Register interest <span class="arrow" aria-hidden="true">→</span></a>
+          <a class="button secondary" href="learn.html">Start learning now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
 </main>
 
+<!-- FOOTER (shared) -->
 <footer class="site-footer">
-  <div class="inner">
-    <p>This project is supported by the Elsevier Mathematical Sciences Sponsorship Fund.</p>
-    <p>Contact: <a href="mailto:vinh.dq4@buv.edu.vn">vinh.dq4@buv.edu.vn</a> · <a href="accessibility.html">Accessibility statement</a></p>
-    <p>© 2026 Inclusive AI Pathway. Content licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="site-name" href="index.html">
+          <svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect width="40" height="40" rx="12" fill="#3d2275"/><path d="M9 29 C15 29 15 20 20 20 S25 11 31 11" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="1 4.5"/><circle cx="9" cy="29" r="4" fill="#8ee3c8"/><circle cx="20" cy="20" r="4" fill="#ffd166"/><circle cx="31" cy="11" r="4" fill="#ff7452"/></svg>
+          <span>Inclusive AI Pathway</span>
+        </a>
+        <p>A free pathway into AI for women with disabilities in Vietnam. Supported by the Elsevier Mathematical Sciences Sponsorship Fund.</p>
+      </div>
+      <div>
+        <h2>Explore</h2>
+        <ul>
+          <li><a href="pathway.html">The pathway</a></li>
+          <li><a href="learn.html">Learning resources</a></li>
+          <li><a href="join.html">Join or mentor</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Contact</h2>
+        <ul>
+          <li><a href="mailto:vinh.dq4@buv.edu.vn">vinh.dq4@buv.edu.vn</a></li>
+          <li><a href="accessibility.html">Accessibility statement</a></li>
+          <li><a href="vi/index.html" lang="vi" hreflang="vi">Tiếng Việt</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Inclusive AI Pathway. Content licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
+    </div>
   </div>
 </footer>
+<!-- /FOOTER -->
 </body>
 </html>

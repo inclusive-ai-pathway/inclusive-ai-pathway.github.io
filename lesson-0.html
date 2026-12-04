@@ -6,6 +6,10 @@
 <title>Lesson 0: What is a machine learning model? — Inclusive AI Pathway</title>
 <meta name="description" content="A short, accessible first lesson: what a machine learning model is, with one simple equation, a worked example and a small Python program.">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#2a1650">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&display=swap">
 <link rel="stylesheet" href="assets/css/style.css">
 <script>
   window.MathJax = {
@@ -28,9 +32,13 @@
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to main content</a>
+<!-- HEADER (shared) -->
 <header class="site-header">
-  <div class="inner">
-    <a class="site-name" href="index.html">Inclusive AI Pathway</a>
+  <div class="container header-row">
+    <a class="site-name" href="index.html">
+      <svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect width="40" height="40" rx="12" fill="#2a1650"/><path d="M9 29 C15 29 15 20 20 20 S25 11 31 11" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="1 4.5"/><circle cx="9" cy="29" r="4" fill="#8ee3c8"/><circle cx="20" cy="20" r="4" fill="#ffd166"/><circle cx="31" cy="11" r="4" fill="#ff7452"/></svg>
+      <span>Inclusive AI Pathway</span>
+    </a>
     <nav aria-label="Main">
       <ul>
         <li><a href="index.html">Home</a></li>
@@ -42,116 +50,158 @@
         <li><a href="vi/index.html" lang="vi" hreflang="vi">Tiếng Việt</a></li>
       </ul>
     </nav>
-    <div class="a11y-tools" role="group" aria-label="Display settings" hidden>
-      <button type="button" data-action="smaller" aria-label="Decrease text size">A−</button>
-      <button type="button" data-action="larger" aria-label="Increase text size">A+</button>
-      <button type="button" data-action="reset">Reset</button>
-      <button type="button" data-action="contrast" aria-pressed="false">High contrast</button>
-      <button type="button" data-action="dyslexia" aria-pressed="false">Dyslexia-friendly spacing</button>
+    <div class="display-settings" hidden>
+      <button type="button" class="display-toggle" aria-expanded="false" aria-controls="display-panel">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg>
+        Display
+      </button>
+      <div class="display-panel" id="display-panel" hidden>
+        <p id="display-label">Display settings</p>
+        <div class="a11y-tools" role="group" aria-labelledby="display-label" hidden>
+          <button type="button" data-action="smaller" aria-label="Decrease text size">A−</button>
+          <button type="button" data-action="reset" aria-label="Reset display settings">Reset</button>
+          <button type="button" data-action="larger" aria-label="Increase text size">A+</button>
+          <button type="button" class="wide" data-action="contrast" aria-pressed="false">High contrast</button>
+          <button type="button" class="wide" data-action="dyslexia" aria-pressed="false">Dyslexia-friendly spacing</button>
+        </div>
+      </div>
     </div>
   </div>
 </header>
+<!-- /HEADER -->
 
 <main id="main" tabindex="-1">
-  <h1>Lesson 0: What is a machine learning model?</h1>
-  <p>You do not need any experience. Every equation is followed by a sentence in plain language, so you can follow along even if you use a screen reader or do not read maths.</p>
+  <section class="page-hero"><div class="container">
+    <p class="eyebrow">Lesson 0 · Start here</p>
+    <h1>Lesson 0: What is a machine learning model?</h1>
+    <p class="lead">You do not need any experience. Every equation is followed by a sentence in plain language, so you can follow along even if you use a screen reader or do not read maths.</p>
+  </div></section>
+  <div class="container prose">
+      <h2>The big idea</h2>
+      <p>A machine learning model learns a rule from examples. Instead of writing the rule yourself, you show the computer many examples of inputs and the answers that go with them. The computer then finds a rule that fits those examples well enough to make a prediction for a new input.</p>
 
-  <h2>The big idea</h2>
-  <p>A machine learning model learns a rule from examples. Instead of writing the rule yourself, you show the computer many examples of inputs and the answers that go with them. The computer then finds a rule that fits those examples well enough to make a prediction for a new input.</p>
+      <h2>A simple model: a straight line</h2>
+      <p>The simplest model is a straight line. We write it like this:</p>
+      <p class="mjx-display">\[ y = w\,x + b \]</p>
+      <p>In plain words: the answer <em>y</em> is found by multiplying the input <em>x</em> by a number <em>w</em>, and then adding a number <em>b</em>.</p>
+      <ul>
+        <li><strong>x</strong> is the input, for example the number of hours a student studies.</li>
+        <li><strong>y</strong> is the output, the prediction, for example the score the model expects.</li>
+        <li><strong>w</strong> is the weight. It sets how steep the line is: how much the output changes for each extra hour.</li>
+        <li><strong>b</strong> is the bias. It moves the line up or down: the output before any studying is counted.</li>
+      </ul>
+      <p>Learning means finding good values for <em>w</em> and <em>b</em>, so that the line's predictions match the examples as closely as possible.</p>
 
-  <h2>A simple model: a straight line</h2>
-  <p>The simplest model is a straight line. We write it like this:</p>
-  <p class="mjx-display">\[ y = w\,x + b \]</p>
-  <p>In plain words: the answer <em>y</em> is found by multiplying the input <em>x</em> by a number <em>w</em>, and then adding a number <em>b</em>.</p>
-  <ul>
-    <li><strong>x</strong> is the input, for example the number of hours a student studies.</li>
-    <li><strong>y</strong> is the output, the prediction, for example the score the model expects.</li>
-    <li><strong>w</strong> is the weight. It sets how steep the line is: how much the output changes for each extra hour.</li>
-    <li><strong>b</strong> is the bias. It moves the line up or down: the output before any studying is counted.</li>
-  </ul>
-  <p>Learning means finding good values for <em>w</em> and <em>b</em>, so that the line's predictions match the examples as closely as possible.</p>
+      <h2>A worked example</h2>
+      <p>Here is an imaginary example, with made-up numbers for teaching only. Suppose the model has weight <em>w</em> = 5 and bias <em>b</em> = 40. The rule is then <span>score = 5 × hours + 40</span>. In plain words: each hour of study adds 5 points to a starting score of 40.</p>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Predicted score table">
+        <table>
+          <caption>Predicted score for different hours of study (imaginary numbers)</caption>
+          <thead>
+            <tr>
+              <th scope="col">Hours studied (x)</th>
+              <th scope="col">Predicted score (y)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">0</th>
+              <td>40</td>
+            </tr>
+            <tr>
+              <th scope="row">2</th>
+              <td>50</td>
+            </tr>
+            <tr>
+              <th scope="row">4</th>
+              <td>60</td>
+            </tr>
+            <tr>
+              <th scope="row">6</th>
+              <td>70</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p>For example, with 4 hours of study, the model predicts 5 × 4 + 40 = 60. In plain words: four hours of study gives a predicted score of 60.</p>
 
-  <h2>A worked example</h2>
-  <p>Here is an imaginary example, with made-up numbers for teaching only. Suppose the model has weight <em>w</em> = 5 and bias <em>b</em> = 40. The rule is then <span>score = 5 × hours + 40</span>. In plain words: each hour of study adds 5 points to a starting score of 40.</p>
-  <div class="table-wrap" tabindex="0" role="region" aria-label="Predicted score table">
-    <table>
-      <caption>Predicted score for different hours of study (imaginary numbers)</caption>
-      <thead>
-        <tr>
-          <th scope="col">Hours studied (x)</th>
-          <th scope="col">Predicted score (y)</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <th scope="row">0</th>
-          <td>40</td>
-        </tr>
-        <tr>
-          <th scope="row">2</th>
-          <td>50</td>
-        </tr>
-        <tr>
-          <th scope="row">4</th>
-          <td>60</td>
-        </tr>
-        <tr>
-          <th scope="row">6</th>
-          <td>70</td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
-  <p>For example, with 4 hours of study, the model predicts 5 × 4 + 40 = 60. In plain words: four hours of study gives a predicted score of 60.</p>
-
-  <h2>Try it in Python</h2>
-  <p>This short program makes the same prediction. It uses only plain Python, so it needs no extra libraries.</p>
-  <pre tabindex="0" aria-label="Python code example"><code>w = 5                      # weight: points added per hour
+      <h2>Try it in Python</h2>
+      <p>This short program makes the same prediction. It uses only plain Python, so it needs no extra libraries.</p>
+      <pre tabindex="0" aria-label="Python code example"><code>w = 5                      # weight: points added per hour
 b = 40                     # bias: the starting score
 hours = 4                  # input x: hours studied
 prediction = w * hours + b # y = w x + b
 print("Predicted score:", prediction)
 # Output: Predicted score: 60</code></pre>
-  <div class="note">
-    <h2>Try it</h2>
-    <p>Open <a href="https://colab.research.google.com/">Google Colab</a> in your web browser and create a new notebook. Paste the code into a code cell. Run the cell with the Run button, or with Shift and Enter. Then change <code>hours = 4</code> to <code>hours = 6</code> and run it again. You should see a predicted score of 70. In plain words: six hours of study gives a predicted score of 70.</p>
+      <div class="note">
+        <h2>Try it</h2>
+        <p>Open <a href="https://colab.research.google.com/">Google Colab</a> in your web browser and create a new notebook. Paste the code into a code cell. Run the cell with the Run button, or with Shift and Enter. Then change <code>hours = 4</code> to <code>hours = 6</code> and run it again. You should see a predicted score of 70. In plain words: six hours of study gives a predicted score of 70.</p>
+      </div>
+
+      <h2>Check your understanding</h2>
+      <ol>
+        <li>
+          <p>In the equation y = w x + b, what does x stand for?</p>
+          <details>
+            <summary>Show the answer</summary>
+            <p>x is the input: the information we give the model. In our example, x is the number of hours studied.</p>
+          </details>
+        </li>
+        <li>
+          <p>If w gets bigger, and x and b stay the same, what happens to the prediction?</p>
+          <details>
+            <summary>Show the answer</summary>
+            <p>The prediction gets bigger, when x is a positive number. For example, with w = 6 and 4 hours of study, the prediction is 6 × 4 + 40 = 64, instead of 60. The line becomes steeper.</p>
+          </details>
+        </li>
+        <li>
+          <p>What does "learning" mean for this model?</p>
+          <details>
+            <summary>Show the answer</summary>
+            <p>Learning means finding good values for w and b, so that the predictions match the examples well.</p>
+          </details>
+        </li>
+      </ol>
+
+      <h2>Where next?</h2>
+      <p>Explore the <a href="learn.html">starter resources</a> to continue, or <a href="join.html">register your interest</a> in the pathway.</p>
   </div>
-
-  <h2>Check your understanding</h2>
-  <ol>
-    <li>
-      <p>In the equation y = w x + b, what does x stand for?</p>
-      <details>
-        <summary>Show the answer</summary>
-        <p>x is the input: the information we give the model. In our example, x is the number of hours studied.</p>
-      </details>
-    </li>
-    <li>
-      <p>If w gets bigger, and x and b stay the same, what happens to the prediction?</p>
-      <details>
-        <summary>Show the answer</summary>
-        <p>The prediction gets bigger, when x is a positive number. For example, with w = 6 and 4 hours of study, the prediction is 6 × 4 + 40 = 64, instead of 60. The line becomes steeper.</p>
-      </details>
-    </li>
-    <li>
-      <p>What does "learning" mean for this model?</p>
-      <details>
-        <summary>Show the answer</summary>
-        <p>Learning means finding good values for w and b, so that the predictions match the examples well.</p>
-      </details>
-    </li>
-  </ol>
-
-  <h2>Where next?</h2>
-  <p>Explore the <a href="learn.html">starter resources</a> to continue, or <a href="join.html">register your interest</a> in the pathway.</p>
 </main>
 
+<!-- FOOTER (shared) -->
 <footer class="site-footer">
-  <div class="inner">
-    <p>This project is supported by the Elsevier Mathematical Sciences Sponsorship Fund.</p>
-    <p>Contact: <a href="mailto:vinh.dq4@buv.edu.vn">vinh.dq4@buv.edu.vn</a> · <a href="accessibility.html">Accessibility statement</a></p>
-    <p>© 2026 Inclusive AI Pathway. Content licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a class="site-name" href="index.html">
+          <svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect width="40" height="40" rx="12" fill="#3d2275"/><path d="M9 29 C15 29 15 20 20 20 S25 11 31 11" fill="none" stroke="#fff" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="1 4.5"/><circle cx="9" cy="29" r="4" fill="#8ee3c8"/><circle cx="20" cy="20" r="4" fill="#ffd166"/><circle cx="31" cy="11" r="4" fill="#ff7452"/></svg>
+          <span>Inclusive AI Pathway</span>
+        </a>
+        <p>A free pathway into AI for women with disabilities in Vietnam. Supported by the Elsevier Mathematical Sciences Sponsorship Fund.</p>
+      </div>
+      <div>
+        <h2>Explore</h2>
+        <ul>
+          <li><a href="pathway.html">The pathway</a></li>
+          <li><a href="learn.html">Learning resources</a></li>
+          <li><a href="join.html">Join or mentor</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Contact</h2>
+        <ul>
+          <li><a href="mailto:vinh.dq4@buv.edu.vn">vinh.dq4@buv.edu.vn</a></li>
+          <li><a href="accessibility.html">Accessibility statement</a></li>
+          <li><a href="vi/index.html" lang="vi" hreflang="vi">Tiếng Việt</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Inclusive AI Pathway. Content licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
+    </div>
   </div>
 </footer>
+<!-- /FOOTER -->
 </body>
 </html>

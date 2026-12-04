@@ -135,6 +135,32 @@
       say(message);
     });
 
+    var wrap = document.querySelector('.display-settings');
+    var toggle = document.querySelector('.display-toggle');
+    var panel = document.getElementById('display-panel');
+    if (wrap && toggle && panel) {
+      var setOpen = function (open) {
+        panel.hidden = !open;
+        toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      };
+      toggle.addEventListener('click', function () {
+        setOpen(panel.hidden);
+      });
+      document.addEventListener('keydown', function (event) {
+        if (event.key === 'Escape' && !panel.hidden) {
+          setOpen(false);
+          toggle.focus();
+        }
+      });
+      document.addEventListener('click', function (event) {
+        if (!panel.hidden && !wrap.contains(event.target)) {
+          setOpen(false);
+        }
+      });
+      setOpen(false);
+      wrap.hidden = false;
+    }
+
     tools.hidden = false;
     sync();
   }
